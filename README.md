@@ -63,14 +63,7 @@
 
 ---
 
-###  GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diary-rak10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161b22" alt="Diary's GitHub stats" />
-  <br/>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=diary-rak10&theme=tokyonight&hide_border=true&background=161b22" alt="Diary's GitHub Streak" />
-</div>
 
 ---
 
